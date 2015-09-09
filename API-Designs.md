@@ -8,7 +8,7 @@ GET /aaa/bbb
 #### Parameters
 
 | Name | Type | Description |
-| -- | -- | -- |
+| --- | --- | --- |
 | aa | bb | cc |
 | dd | ee | ff |
 

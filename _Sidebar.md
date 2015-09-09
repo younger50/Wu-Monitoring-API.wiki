@@ -1,7 +1,7 @@
 ### [Introduction](#)
 
 ### [API Design](#)
-- [Authentication](Authentication)
+- [Authentication](API-Design#authentication)
 - [Device](#)
 - [System](#)
 - [Application](#)

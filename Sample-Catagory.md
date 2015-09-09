@@ -1,4 +1,3 @@
-## Sample Catagory
 
 ### Sample Feature
 Some descriptions here.

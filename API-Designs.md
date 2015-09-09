@@ -7,9 +7,9 @@ GET /aaa/bbb
 ```
 #### Parameters
 Name | Type | Description
---|--|--
-aa|bb|cc
-dd|ee|ff
+-- |-- | --
+aa | bb| cc
+dd | ee| ff
 
 #### Example
 ```json

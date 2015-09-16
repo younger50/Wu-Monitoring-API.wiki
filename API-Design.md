@@ -1,5 +1,5 @@
-## Authentication
-### CreateUser
+## Category: Authentication
+### Method: CreateUser
 Create a user information which involve the WuKong system. This created user have authority to build and store & access system data which is belong to this user.
 ```
 POST /create_user

@@ -24,14 +24,32 @@ User can be a real person or an agent. API can define access permission of syste
 ### System
 |Key|Value|Description|
 |---|-----|-----------|
-|Project_id |String |id of system |
+|id |String |id of system |
 |Owner |String |user id of owner |
 |Manager |String Array |user id list with write access |
 |Member |String Array |user id list with read access |
-|Application List |String Array |application id list in this system |
-|Device List |String Array |device id list in this system |
-
+|Application |String Array |application id list in this system |
+|Device |String Array |device id list in this system |
+| | | |
 
 ### Application
+|Key|Value|Description|
+|---|-----|-----------|
+|id |String |id of application |
+|logic |Object |logic definition of application |
+
 ### Device
+|Key|Value|Description|
+|---|-----|-----------|
+|WuObject | | | 
+|Type | | |
+|Capacity | | |
+|Network | | |
+|Location | | |
+
 ### User
+|Key|Value|Description|
+|---|-----|-----------|
+|id |String |System generated id |
+|name |String |Username |
+|password |String |Hashed password |

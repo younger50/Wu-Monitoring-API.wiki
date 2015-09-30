@@ -2,12 +2,10 @@ Welcome to the Wu-Monitoring-API wiki!
 
 # Introduction
 
-# Terminology
+# Architecture
+
+# Database Schema
 ### System
 ### Application
 ### Device
 ### User
-
-# Architecture
-
-# Database Design

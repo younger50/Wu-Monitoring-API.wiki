@@ -1,6 +1,5 @@
 ### [Home](Home)
 - [Introduction](#)
-- [Terminology](#)
 - [Architecture](#)
 - [Database Design](#)
 

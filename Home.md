@@ -7,7 +7,7 @@ Wu Monitoring API is a service component in WuKong to store and manage data, inc
 System is a location based entity, for example a house or an office. It contains devices and applications in that location. It can serve as permission management unit.
 
 ### Application
-Application is a logical function base on devices inside a system.
+Application is a logical function based on devices inside a system.
 
 ### Device
 Device is the basic IO unit in internet of thing, for example a sensor or an actuator.
@@ -43,7 +43,7 @@ Info of applications in a system
 |---|-----|-----------|
 |Id |String |id of application |
 |Name |String |Application name |
-|Logic |Object |logic definition of application |
+|Logic |String??? |logic definition of application |
 
 ### Device
 Info of devices in a system
@@ -64,8 +64,8 @@ Sensing data of devices in a system
 
 |Key|Value|Description|
 |---|-----|-----------|
-|Id |String |id of data creator device |
-|Timestamp |String |time of data creation |
+|DeviceId |String |id of data creator device |
+|TimeStamp |String |time of data creation |
 |Data |String |Entry of data |
 
 ### User

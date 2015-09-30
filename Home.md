@@ -16,27 +16,42 @@ Device is the basic IO unit in internet of thing, for example a sensor or an act
 User can be a real person or an agent. API can define access permission of system for each user.
 
 # Architecture
-
+* A "UserDatabase" keeps entries of all users.  
+* A "SystemDatabase" keeps entries of all systems.  
+* Each system has its own "InternalDatabase" to keeps track of internal data.  
+* The Internal Database contain three collections: for system applications, devices and sensing data.
 
 # Database Schema
-### System
+### User Database
+Info of users in API
+
+|Key|Value|Description|
+|---|-----|-----------|
+|Id |String |id of user |
+|Name |String |Username |
+|Password |String |Hashed password |
+
+### System Database
 Info of systems in API
 
 |Key|Value|Description|
 |---|-----|-----------|
 |Id |String |id of system |
+|Name |String |system name |
 |Owner |String |user id of owner |
 |Manager |String Array |user id list with write access |
 |Member |String Array |user id list with read access |
-|Application |String Array |application id list in this system |
-|Device |String Array |device id list in this system |
+|Database |String |internal database id for this system |
 |Comment |String |additional info about system |
 |Legacy ↓↓↓ | |Unidentified info from old documentation |
 |FBP | | |
 |Gateway | | |
 |WuClass | | |
 
-### Application
+### Internal database
+Unique to each system, containing Application Collection, Device Collection and Data Collection
+
+### Application Collection
 Info of applications in a system
 
 |Key|Value|Description|
@@ -45,21 +60,21 @@ Info of applications in a system
 |Name |String |Application name |
 |Logic |String??? |logic definition of application |
 
-### Device
+### Device Collection
 Info of devices in a system
 
 |Key|Value|Description|
 |---|-----|-----------|
 |Id |String |id of device |
 |Name |String |Device name |
-|Location |String |Device location inside the system |
+|Location |String |Device physical location inside the system |
 |Legacy ↓↓↓ | |Unidentified info from old documentation |
 |WuObject | | | 
 |Type | | |
 |Capacity | | |
 |Network | | |
 
-### Data
+### Data Collection
 Sensing data of devices in a system
 
 |Key|Value|Description|
@@ -67,12 +82,3 @@ Sensing data of devices in a system
 |DeviceId |String |id of data creator device |
 |TimeStamp |String |time of data creation |
 |Data |String |Entry of data |
-
-### User
-Info of user in API
-
-|Key|Value|Description|
-|---|-----|-----------|
-|Id |String |id of user |
-|Name |String |Username |
-|Password |String |Hashed password |

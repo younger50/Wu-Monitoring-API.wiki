@@ -1,8 +1,6 @@
-Welcome to the Wu-Monitoring-API wiki!
-
 # Introduction
-
-Data store service is a service component in WuKong to store data, including data collected from physical sensors and online services, on permanent storage devices. 
+Welcome to the Wu-Monitoring-API wiki!  
+Wu Monitoring API is a service component in WuKong to store and manage data, including data collected from physical sensors and online services. 
 
 # Terminology
 ### System
@@ -22,34 +20,59 @@ User can be a real person or an agent. API can define access permission of syste
 
 # Database Schema
 ### System
+Info of systems in API
+
 |Key|Value|Description|
 |---|-----|-----------|
-|id |String |id of system |
+|Id |String |id of system |
 |Owner |String |user id of owner |
 |Manager |String Array |user id list with write access |
 |Member |String Array |user id list with read access |
 |Application |String Array |application id list in this system |
 |Device |String Array |device id list in this system |
-| | | |
+|Comment |String |additional info about system |
+|Legacy ↓↓↓ | |Unidentified info from old documentation |
+|FBP | | |
+|Gateway | | |
+|WuClass | | |
 
 ### Application
+Info of applications in a system
+
 |Key|Value|Description|
 |---|-----|-----------|
-|id |String |id of application |
-|logic |Object |logic definition of application |
+|Id |String |id of application |
+|Name |String |Application name |
+|Logic |Object |logic definition of application |
 
 ### Device
+Info of devices in a system
+
 |Key|Value|Description|
 |---|-----|-----------|
+|Id |String |id of device |
+|Name |String |Device name |
+|Location |String |Device location inside the system |
+|Legacy ↓↓↓ | |Unidentified info from old documentation |
 |WuObject | | | 
 |Type | | |
 |Capacity | | |
 |Network | | |
-|Location | | |
 
-### User
+### Data
+Sensing data of devices in a system
+
 |Key|Value|Description|
 |---|-----|-----------|
-|id |String |System generated id |
-|name |String |Username |
-|password |String |Hashed password |
+|Id |String |id of data creator device |
+|Timestamp |String |time of data creation |
+|Data |String |Entry of data |
+
+### User
+Info of user in API
+
+|Key|Value|Description|
+|---|-----|-----------|
+|Id |String |id of user |
+|Name |String |Username |
+|Password |String |Hashed password |

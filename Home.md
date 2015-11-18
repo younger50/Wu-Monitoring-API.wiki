@@ -73,6 +73,7 @@ Sensing data of devices in a system
 |Data |String |Entry of data | 
 
 #### Note
-TODO 10/26 **Survey time stamp storage**  
+TODO 10/26 **Survey time stamp storage**    
+1. Storage data: [64-bits of seconds from 1970/01/01 UTC](https://docs.mongodb.org/manual/reference/bson-types/#document-bson-type-date) , yet the API should support more format processing. 
 TODO 10/26 **Permission access by Wukong master or plugin?**  
-Proposed **Wuplugin maintain login session and return key to wukobject for data upload**  
+1. Proposed: Wuplugin maintain login session and return key to wukobject for data upload, wu-plugin need ssh/https session to avoid Account/Password leak. Update key in a time period to avoid sniffer.

@@ -126,6 +126,8 @@ POST /demo/send_data?apikey=KEY
 |Time |String |Time of data collection on device |
 |Data |String |Entry of data |
 
+! Time can be save as 64bit integer   
+
 #### Example
 ```json
 {
@@ -157,4 +159,5 @@ Status: 401 Unauthorized
 ```
 
 ### Method: GetDeviceData  
-Get collected data of a specific device   
+Get collected data of a specific device    
+! Can get data in a time range

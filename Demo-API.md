@@ -6,8 +6,8 @@ Can add device and send data of that device
 
 
 ### Method: Login
-Send user account and password to get API key.
-!! Need SSL in the future
+Send user account and password to get API key.   
+!! Need SSL in the future   
 
 ```
 POST /demo/login
@@ -96,11 +96,16 @@ Status: 401 Unauthorized
 }
 ```
 
-### Method: DataFeed
+### Method: GetDevices  
+List all devices in the system   
+
+
+
+### Method: SendData
 Send data from device to server
 
 ```
-POST /demo/data_feed
+POST /demo/send_data
 ```
 
 #### Parameters
@@ -141,3 +146,6 @@ Status: 401 Unauthorized
   "status":"invalid key"
 }
 ```
+
+### Method: GetDeviceData  
+Get collected data of a specific device   

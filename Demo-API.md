@@ -36,7 +36,7 @@ Status: 200 OK
 ```json
 {
   "status":"login success",
-  "key":"abc123",
+  "apikey":"abc123",
 }
 ```
 
@@ -54,24 +54,29 @@ Status: 401 Unauthorized
 Create a new wukong device in the system
 
 ```
-POST /demo/create_device
+POST /demo/create_device?apikey=KEY
 ```
 
 #### Parameters
+##### URL query
+|Key|Value|Description|
+|---|-----|-----------|
+|apikey |String |Authentication Key |  
+
+##### Post Body
 |Key|Value|Description|
 |---|-----|-----------|
 |WuID |String |Wukong ID of device | 
 |Name |String |Device name |
 |Location |String |Device physical location inside the system |
-|Key |String |Authentication Key |  
+
 
 #### Example
 ```json
 {
   "WuID":"5566",
   "Name":"lightsensor",
-  "Location":"bedroom",
-  "Key":"abc123"
+  "Location":"bedroom"
 }
 ```
 
@@ -105,24 +110,28 @@ List all devices in the system
 Send data from device to server
 
 ```
-POST /demo/send_data
+POST /demo/send_data?apikey=KEY
 ```
 
 #### Parameters
+##### URL query
+|Key|Value|Description|
+|---|-----|-----------|
+|apikey |String |Authentication Key |  
+
+##### Post Body
 |Key|Value|Description|
 |---|-----|-----------|
 |WuID |String |Wukong ID of device | 
 |Time |String |Time of data collection on device |
 |Data |String |Entry of data |
-|Key |String |Authentication Key |  
 
 #### Example
 ```json
 {
   "WuID":"5566",
   "Time":"2015/11/11 11:10",
-  "Data":"11",
-  "Key":"abc123"
+  "Data":"11"
 }
 ```
 

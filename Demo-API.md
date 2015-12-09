@@ -136,7 +136,7 @@ Status: 200 OK
 
 ```json
 {
-  "status":"create device success"
+  "status":"create device success",
   "Devices":
   [
     {

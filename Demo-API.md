@@ -54,7 +54,7 @@ Status: 401 Unauthorized
 Create a new wukong device in the system
 
 ```
-POST /demo/create_device?apikey=KEY
+POST /demo/create_device
 ```
 
 #### Parameters
@@ -72,6 +72,9 @@ POST /demo/create_device?apikey=KEY
 
 
 #### Example
+```URL
+/demo/create_device?apikey=KEY
+```
 ```json
 {
   "WuID":"5566",
@@ -101,9 +104,64 @@ Status: 401 Unauthorized
 }
 ```
 
-### Method: GetDevices  
+### Method: GetAllDevice  
 List all devices in the system   
+```
+GET /demo/get_all_device?apikey=KEY
+```
 
+#### Parameters
+##### URL query
+|Key|Value|Description|
+|---|-----|-----------|
+|apikey |String |Authentication Key |  
+
+##### Post Body
+|Key|Value|Description|
+|---|-----|-----------|
+|WuID |String |Wukong ID of device | 
+|Name |String |Device name |
+|Location |String |Device physical location inside the system |
+
+
+#### Example
+```url
+/demo/get_all_device?apikey=KEY
+```
+
+#### Response
+```
+Status: 200 OK
+```
+
+```json
+{
+  "status":"create device success"
+  "Devices":
+  [
+    {
+      "WuID":"5566",
+      "Name":"light sensor",
+      "Location":"bed room"
+    },
+    {
+      "WuID":"1234",
+      "Name":"temperature sensor",
+      "Location":"living room"
+    }
+  ]
+}
+```
+
+```
+Status: 401 Unauthorized
+```
+
+```json
+{
+  "status":"invalid key"
+}
+```
 
 
 ### Method: SendData

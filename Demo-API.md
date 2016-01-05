@@ -116,14 +116,6 @@ GET /demo/get_all_device?apikey=KEY
 |---|-----|-----------|
 |apikey |String |Authentication Key |  
 
-##### Post Body
-|Key|Value|Description|
-|---|-----|-----------|
-|WuID |String |Wukong ID of device | 
-|Name |String |Device name |
-|Location |String |Device physical location inside the system |
-
-
 #### Example
 ```url
 /demo/get_all_device?apikey=KEY
@@ -218,4 +210,58 @@ Status: 401 Unauthorized
 
 ### Method: GetDeviceData  
 Get collected data of a specific device    
-! Can get data in a time range
+
+Send data from device to server
+
+```
+GET /demo/get_data?apikey=KEY&WuID=ID&TStart=TIME&TEnd=TIME
+```
+
+#### Parameters
+##### URL query
+|Key|Value|Description|
+|---|-----|-----------|
+|apikey |String |Authentication Key |  
+|WuID |String |Wukong ID of device | 
+|TStart |String |Start Time of data collection on device |
+|TEnd |String |End Time of data collection on device |
+
+
+! Time can be save as 64bit integer   
+
+#### Example
+```url
+/demo/get_data?apikey=KEY&WuID=ID&TStart=TIME&TEnd=TIME
+```
+
+#### Response
+```
+Status: 200 OK
+```
+
+```json
+{
+ "status":"get data success",
+ "Data":
+ [
+  {
+   "Time":"2015/11/11 11:10",
+   "Data":"11"
+  },
+  {
+   "Time":"2015/11/12 11:12",
+   "Data":"12"
+  }
+ ]
+}
+```
+
+```
+Status: 401 Unauthorized
+```
+
+```json
+{
+  "status":"invalid key"
+}
+```

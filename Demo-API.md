@@ -208,10 +208,8 @@ Status: 401 Unauthorized
 }
 ```
 
-### Method: GetDeviceData  
+### Method: GetData  
 Get collected data of a specific device    
-
-Send data from device to server
 
 ```
 GET /demo/get_data?apikey=KEY&WuID=ID&TStart=TIME&TEnd=TIME
